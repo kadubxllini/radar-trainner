@@ -10,7 +10,7 @@ from datetime import datetime
 from collections import defaultdict
 from contextlib import closing
 
-from flask import Flask, render_template, request, redirect, jsonify, make_response, cli, abort, send_from_directory, send_file, has_request_context, g
+from flask import Flask, render_template, request, redirect, jsonify, make_response, cli, abort, send_from_directory, send_file, has_request_context, g, flash, get_flashed_messages
 from daily_report import MovementConnection, ensure_schema, day_bounds, local_time, CUIABA
 import json
 import math
@@ -331,8 +331,11 @@ def salvar():
     if not nome: return redirect('/')
     
     conn = conectar()
-    if conn.execute('SELECT id FROM Cliente WHERE LOWER(nome) = LOWER(?)', (nome,)).fetchone():
+    existente = conn.execute('SELECT c.nome, p.nome FROM Cliente c LEFT JOIN Pasta p ON p.id = c.pasta_id WHERE LOWER(c.nome) = LOWER(?)', (nome,)).fetchone()
+    if existente:
         conn.close()
+        local = f' (pasta {existente[1]})' if existente[1] else ''
+        flash(f'Já existe um cliente chamado "{existente[0]}"{local}. Nada foi criado.')
         return redirect('/') 
         
     cursor = conn.cursor()

@@ -257,3 +257,6 @@ body.dark-mode .calendar-day.selected{color:#0f1b2d}
 @media(max-width:1100px){.page-heading,.table-toolbar{padding-left:24px;padding-right:24px}.view-tabs{margin:0 24px;max-width:calc(100% - 48px)}.table-area{margin:0 24px}}
 @media(max-width:650px){.app-header{padding:0 12px;gap:8px}.app-header .header-actions{gap:5px}.app-header .brand small{display:none}.app-header .brand{font-size:19px;gap:8px}.app-header .brand img{width:34px;height:30px}.header-actions .header-tool,.header-actions .theme-button,.settings-dropdown #settingsToggle{width:31px;height:31px;border-radius:8px}.page-heading{padding:20px 16px 16px}.page-heading h1{font-size:24px}.page-heading .primary{height:40px;font-size:13px;padding:0 14px}.view-tabs{margin:0 16px;max-width:calc(100% - 32px)}.view-tab{font-size:12.5px;padding:0 10px}.table-toolbar{padding:14px 16px}.table-area{margin:0 12px;border-radius:12px}.toolbar-actions .subtle-button{width:42px;padding:0;justify-content:center}.daily-report-page{padding:0 16px 30px}.main-content .chat-header,.main-content .detail-top,.chat-input-area{padding-left:18px;padding-right:18px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.radar-table .company-col{width:24%}
+.radar-table th:nth-child(3){width:21%}
+.radar-table th:nth-child(4){width:20%}

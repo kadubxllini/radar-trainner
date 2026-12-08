@@ -1,6 +1,6 @@
 # RADAR - Trainner RH
 
-[![Testes](https://github.com/kadubxllini/banco-trainner/actions/workflows/tests.yml/badge.svg)](https://github.com/kadubxllini/banco-trainner/actions/workflows/tests.yml)
+[![Testes](https://github.com/kadubxllini/radar-trainner/actions/workflows/tests.yml/badge.svg)](https://github.com/kadubxllini/radar-trainner/actions/workflows/tests.yml)
 
 ![Interface do projeto](docs/images/painel.png)
 

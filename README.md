@@ -4,7 +4,7 @@
 
 ![Interface do projeto](docs/images/painel.png)
 
-Painel real executado localmente com empresa e conta fictícias; nenhum dado da instalação da Trainner foi usado.
+Painel real executado localmente com empresas e conta fictícias; nenhum dado da instalação da Trainner foi usado.
 
 
 Painel web para acompanhar empresas e processos de recrutamento em uma tabela

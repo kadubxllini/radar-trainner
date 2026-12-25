@@ -4,13 +4,6 @@
 
 ![Painel do RADAR com empresas, vagas e etapas fictícias](docs/images/painel.png)
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="docs/images/empresa.png" alt="Histórico de uma empresa fictícia no RADAR" width="100%"><br>Histórico de uma empresa.</td>
-    <td width="50%" valign="top"><img src="docs/images/relatorio.png" alt="Relatório diário do RADAR com quem fez cada mudança" width="100%"><br>Relatório diário.</td>
-  </tr>
-</table>
-
 Painel real executado localmente com empresas e conta fictícias; nenhum dado da instalação da Trainner foi usado.
 
 
